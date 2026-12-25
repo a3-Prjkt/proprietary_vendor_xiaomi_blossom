@@ -884,5 +884,6 @@ PRODUCT_PACKAGES += \
     mediatek-telephony-base \
     mediatek-telephony-common \
     com.fingerprints.extension \
+    libalsautils-v30 \
     libwifi-hal-mtk \
     manifest_android.hardware.drm@1.4-service.widevine \
