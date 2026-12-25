@@ -873,9 +873,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/blossom/proprietary/vendor/thh/ta/e5140b3376fa4c63ab18062caab2fb5c.ta:$(TARGET_COPY_OUT_VENDOR)/thh/ta/e5140b3376fa4c63ab18062caab2fb5c.ta
 
 PRODUCT_PACKAGES += \
-    libfmjni \
-    libalsautils-v30 \
-    libwifi-hal-mtk \
     ImsService \
     mediatek-common \
     mediatek-framework \
@@ -888,4 +885,3 @@ PRODUCT_PACKAGES += \
     mediatek-telephony-common \
     com.fingerprints.extension \
     manifest_android.hardware.drm@1.4-service.widevine \
-    vendor.mediatek.hardware.gpu@1.0-service
